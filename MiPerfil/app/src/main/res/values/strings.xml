@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Mi Perfil</string>
+
+    <!-- Activity 1: Bienvenida -->
+    <string name="bienvenida_titulo">¡Bienvenido!</string>
+    <string name="bienvenida_subtitulo">Completa tu perfil personal</string>
+    <string name="btn_iniciar">Iniciar</string>
+
+    <!-- Activity 2: Registro -->
+    <string name="registro_titulo">Registro de Perfil</string>
+    <string name="label_nombres">Nombres y apellidos</string>
+    <string name="label_correo">Correo electrónico</string>
+    <string name="label_telefono">Teléfono</string>
+    <string name="label_fecha">Fecha de nacimiento (DD/MM/AAAA)</string>
+    <string name="label_direccion">Dirección de residencia</string>
+    <string name="btn_tomar_foto"> Tomar Foto</string>
+    <string name="btn_guardar"> Guardar</string>
+    <string name="btn_limpiar"> Limpiar</string>
+
+    <!-- Mensajes de validación -->
+    <string name="error_campos_vacios"> Complete todos los campos</string>
+    <string name="error_correo_invalido"> Correo electrónico inválido</string>
+    <string name="error_telefono"> Teléfono inválido (mínimo 8 dígitos)</string>
+    <string name="error_fecha"> Fecha inválida (use DD/MM/AAAA)</string>
+    <string name="registro_exitoso"> Perfil guardado exitosamente</string>
+
+    <!-- Permiso cámara -->
+    <string name="permiso_camara_requerido">Esta app necesita acceso a la cámara para tomar fotos</string>
+    <string name="permiso_camara_concedido"> Permiso de cámara concedido</string>
+    <string name="permiso_camara_denegado"> Permiso de cámara denegado</string>
+    <string name="camara_disponible"> Cámara disponible</string>
+
+    <!-- Activity 3: Perfil -->
+    <string name="perfil_titulo"> Mi Perfil</string>
+    <string name="btn_regresar">⬅ Regresar al inicio</string>
+    <string name="btn_nuevo_perfil"> Nuevo perfil</string>
+    <string name="sin_foto">Sin foto</string>
+</resources>
